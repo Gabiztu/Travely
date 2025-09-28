@@ -347,9 +347,9 @@ nav .links ul li a {
   -webkit-box-pack: center;
       -ms-flex-pack: center;
           justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
   margin-bottom: 1rem;
   gap: 1rem;
 }
@@ -373,10 +373,17 @@ nav .links ul li a {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 3.5rem;
+          flex: 0 0 3.5rem;
 }
 
 .next-trip .content .steps .step .icon img {
-  height: 3rem;
+  height: 2rem;
+  width: auto;
+  display: block;
 }
 
 .next-trip .trip {
