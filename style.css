@@ -344,9 +344,9 @@ nav .links ul li a {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
   -webkit-box-align: start;
       -ms-flex-align: start;
           align-items: flex-start;
@@ -356,7 +356,7 @@ nav .links ul li a {
 
 .next-trip .content .steps .step .text .title {
   font-size: 1.2rem;
-  margin: 0.3rem 0;
+  margin: 0;
 }
 
 .next-trip .content .steps .step .text p {
@@ -378,6 +378,20 @@ nav .links ul li a {
   -webkit-box-flex: 0;
       -ms-flex: 0 0 3.5rem;
           flex: 0 0 3.5rem;
+}
+
+/* Vertically center text block to align consistently with icon */
+.next-trip .content .steps .step .text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
 }
 
 .next-trip .content .steps .step .icon img {
