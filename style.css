@@ -382,7 +382,7 @@ nav .links ul li a {
 
 .next-trip .content .steps .step .icon img {
   height: 2rem;
-  width: auto;
+  width: 2rem;
   display: block;
 }
 
@@ -927,4 +927,3 @@ footer span {
     margin: 0 6rem;
   }
 }
-/*# sourceMappingURL=style.css.map */
