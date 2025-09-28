@@ -1,7 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Zen+Tokyo+Zoo&display=swap");
-$primaryColor: #1b2f5a;
-$secondaryColor: #f07167;
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap");
+$primaryColor: #0f172a;
+$secondaryColor: #0ea5e9;
 
 html {
   scroll-behavior: smooth;
@@ -18,10 +17,7 @@ body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  background-image: url("assets/Decore.png");
-  background-repeat: no-repeat;
-  background-position: top 0 right 0;
-  font-family: "Poppins", sans-serif;
+  font-family: "Inter", sans-serif;
   color: $primaryColor;
 }
 
@@ -47,7 +43,7 @@ button {
   border-radius: 0.5rem;
   color: white;
   border: none;
-  background-color: #ff9f1c;
+  background-color: $secondaryColor;
   font-size: 1.1rem;
 }
 
@@ -88,7 +84,7 @@ nav {
     .brand {
       color: $primaryColor;
       font-size: 3rem;
-      font-family: "Zen Tokyo Zoo", cursive;
+      font-family: "Playfair Display", serif;
     }
     .responsive-toggle {
       display: none;
@@ -124,10 +120,6 @@ nav {
       text-transform: capitalize;
       margin-bottom: 1rem;
       span {
-        background-image: url("assets/Decore\ Text.png");
-        background-size: 120%;
-        background-repeat: no-repeat;
-        background-position: bottom 5px left 0;
       }
     }
     .description {
@@ -151,8 +143,9 @@ nav {
           justify-content: center;
           align-items: center;
           margin-right: 1rem;
-          background-color: #f94144;
-          box-shadow: #f941443d 0px 10px 20px, #f9414449 0px 6px 6px;
+          background-color: $secondaryColor;
+          box-shadow: rgba(14, 165, 233, 0.24) 0px 10px 20px,
+            rgba(14, 165, 233, 0.32) 0px 6px 6px;
           i {
             font-size: 0.8rem;
           }
@@ -353,14 +346,7 @@ nav {
   }
 }
 
-.brands {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  img {
-    margin: 0 2rem;
-  }
-}
+
 
 .subscribe {
   height: 25rem;
@@ -387,7 +373,7 @@ nav {
     }
   }
   button {
-    background-color: #f07167;
+    background-color: $secondaryColor;
     padding: 1.1rem 3rem;
   }
 }
@@ -401,7 +387,7 @@ footer {
       .logo {
         color: $primaryColor;
         font-size: 3rem;
-        font-family: "Zen Tokyo Zoo", cursive;
+        font-family: "Playfair Display", serif;
       }
       .subTitle {
         width: 80%;
@@ -427,7 +413,7 @@ footer {
           display: flex;
           align-items: center;
           justify-content: center;
-          background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
+          background-image: linear-gradient(to right, #0ea5e9 0%, #22d3ee 100%);
           i {
             font-size: 1.3rem;
           }
@@ -534,13 +520,6 @@ footer {
       height: min-content;
     }
   }
-  .brands {
-    flex-direction: column;
-    margin: 2rem 0;
-    img {
-      margin: 1.2rem 0;
-    }
-  }
   .subscribe {
     .title {
       font-size: 1rem;
@@ -633,13 +612,6 @@ footer {
     .review {
       width: 10rem;
       height: min-content;
-    }
-  }
-  .brands {
-    flex-direction: column;
-    margin: 2rem 0;
-    img {
-      margin: 1.2rem 0;
     }
   }
   .subscribe {

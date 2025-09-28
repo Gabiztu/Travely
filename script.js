@@ -29,7 +29,6 @@ sr.reveal(
   .destination,
   .next-trip,
   .testimonials,
-  .brands,
   .subscribe,
   footer
   `,
